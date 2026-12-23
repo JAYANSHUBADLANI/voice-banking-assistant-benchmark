@@ -1,0 +1,20 @@
+family,a,b,diff,lo,hi,only_a_right,only_b_right,p,p_holm
+google_vs_whisper,qwen2.5:7b + google_asr,qwen2.5:7b + tiny,0.0351967,0.0227743,0.047619,76,25,3.72314e-07,7.07397e-06
+google_vs_whisper,qwen2.5:7b + google_asr,qwen2.5:7b + base,0.00414079,-0.00621118,0.0138026,33,27,0.518958,1
+google_vs_whisper,qwen2.5:7b + google_asr,qwen2.5:7b + small,-0.00690131,-0.0165631,0.00207039,19,29,0.193413,0.773651
+google_vs_whisper,qwen2.5:7b + google_asr,qwen2.5:7b + medium,-0.0138026,-0.0220842,-0.00619393,9,29,0.00165805,0.0215547
+google_vs_whisper,qwen2.5:14b + google_asr,qwen2.5:14b + tiny,0.0296756,0.0172533,0.0414079,67,24,7.34855e-06,0.000124925
+google_vs_whisper,qwen2.5:14b + google_asr,qwen2.5:14b + base,0.00552105,-0.00483092,0.015873,33,25,0.358143,1
+google_vs_whisper,qwen2.5:14b + google_asr,qwen2.5:14b + small,-0.0110421,-0.0186335,-0.00412353,7,23,0.00522288,0.0574517
+google_vs_whisper,qwen2.5:14b + google_asr,qwen2.5:14b + medium,-0.0124224,-0.0200138,-0.00483092,7,25,0.0021024,0.0252288
+larger_vs_smaller_whisper,qwen2.5:7b + base,qwen2.5:7b + tiny,0.0310559,0.0186335,0.0434783,66,21,1.41008e-06,2.53814e-05
+larger_vs_smaller_whisper,qwen2.5:7b + small,qwen2.5:7b + base,0.0110421,0.00207039,0.0193409,29,13,0.0195205,0.175684
+larger_vs_smaller_whisper,qwen2.5:7b + medium,qwen2.5:7b + small,0.00690131,0.000690131,0.0138026,16,6,0.0524788,0.350717
+larger_vs_smaller_whisper,qwen2.5:14b + base,qwen2.5:14b + tiny,0.0241546,0.0124224,0.0358868,56,21,8.21592e-05,0.00123239
+larger_vs_smaller_whisper,qwen2.5:14b + small,qwen2.5:14b + base,0.0165631,0.00828157,0.0255349,30,6,6.96017e-05,0.00111363
+larger_vs_smaller_whisper,qwen2.5:14b + medium,qwen2.5:14b + small,0.00138026,-0.00207039,0.00483092,4,2,0.6875,1
+larger_vs_smaller_llm,qwen2.5:14b + google_asr,qwen2.5:7b + google_asr,0.00828157,0.000672878,0.015873,22,10,0.0501025,0.350717
+larger_vs_smaller_llm,qwen2.5:14b + tiny,qwen2.5:7b + tiny,0.0138026,0.00414079,0.0241546,38,18,0.0104548,0.104548
+larger_vs_smaller_llm,qwen2.5:14b + base,qwen2.5:7b + base,0.00690131,-0.00138026,0.0151829,23,13,0.132498,0.662491
+larger_vs_smaller_llm,qwen2.5:14b + small,qwen2.5:7b + small,0.0124224,0.00552105,0.0193237,22,4,0.000533521,0.0074693
+larger_vs_smaller_llm,qwen2.5:14b + medium,qwen2.5:7b + medium,0.00690131,0.00138026,0.0124224,14,4,0.0308838,0.24707

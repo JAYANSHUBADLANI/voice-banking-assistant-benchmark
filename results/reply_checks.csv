@@ -1,0 +1,9 @@
+llm,stt,n,nonempty,short_enough,on_topic,passed,atm_limit_replies,atm_limit_replies_with_amount
+qwen2.5:7b,tiny,140,1,1,0.978571,0.978571,9,7
+qwen2.5:7b,base,140,1,1,0.971429,0.971429,10,8
+qwen2.5:7b,small,140,1,1,0.978571,0.978571,10,9
+qwen2.5:7b,medium,140,1,1,0.978571,0.978571,10,9
+qwen2.5:14b,tiny,140,1,1,0.978571,0.978571,10,8
+qwen2.5:14b,base,140,1,1,0.964286,0.964286,10,9
+qwen2.5:14b,small,140,1,1,0.957143,0.957143,10,10
+qwen2.5:14b,medium,140,1,1,0.957143,0.957143,10,10
